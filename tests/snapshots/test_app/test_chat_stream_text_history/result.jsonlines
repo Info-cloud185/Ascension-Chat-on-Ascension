@@ -1,0 +1,7 @@
+{"delta": {"content": "The", "role": null}}
+{"delta": {"content": " capital", "role": null}}
+{"delta": {"content": " of", "role": null}}
+{"delta": {"content": " Germany", "role": null}}
+{"delta": {"content": " is", "role": null}}
+{"delta": {"content": " Berlin.", "role": null}}
+{"delta": {"content": null, "role": null}, "finish_reason": "stop"}
